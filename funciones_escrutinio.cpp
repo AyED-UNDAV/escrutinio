@@ -7,7 +7,7 @@
 const int MAX_NOMBRE = 50;
 const int MAX_PARTIDOS = 10;
 const int MAX_CIRCUITOS = 50;
-const int MAX_MESAS = 1000;
+const int MAX_MESAS = 5;
 
 struct Voto
 {
@@ -36,8 +36,8 @@ Partido partidosTemporal[MAX_PARTIDOS] = {
 
 bool deboGenerarMasVotos()
 {
-    int dado = rand() % 100;
-    return dado != 99;
+    int dado = rand() % 10;
+    return dado != 9;
 }
 
 bool esVotoAnulado()
